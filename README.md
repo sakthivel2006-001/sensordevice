@@ -1,6 +1,6 @@
 # Ex.No:4 Develop a simple application to display the avaliable sensor in android mobile devices using Sensor Manager in android studio.
-## NAME: ANNIE ANJANA A
-## REGISTER NUMBER: 212224040025
+## NAME: SAKTHIVEL S
+## REGISTER NUMBER: 212223220090
 ## AIM:
 
 To develop a sensor application to use the sensor manager class to identify and get the list of available sensors on a device. in Android Studio.
